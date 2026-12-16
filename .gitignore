@@ -1,0 +1,11 @@
+node_modules/
+dist/
+artifacts/
+*.local
+*.log
+.vs/
+.vscode/
+.idea/
+.DS_Store
+.agenthub/
+.claude/
